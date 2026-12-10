@@ -1,0 +1,5 @@
+name = input ("your name")
+password = input ("your password")
+print(input)
+print("welcome" + name)
+print("your password is" + password)

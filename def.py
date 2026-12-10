@@ -1,0 +1,20 @@
+def print_my_name(name,country,age):
+    return "your name is" + name + "from" + country + "your age is "+ str(age)
+
+    print(print_my_name("ahmed", "egypt", "25"))
+    print(print_my_name("ali", "saudi arabia", "30"))
+    print(print_my_name("mohamed", "uae", "28"))
+    print(print_my_name("sara", "qatar", "22"))
+    print(print_my_name("fatima", "bahrain", "27"))
+    print(print_my_name("hassan", "kuwait", "29"))
+    print(print_my_name("layla", "oman", "24"))
+    print(print_my_name("omar", "jordan", "26"))
+    print(print_my_name("noura", "lebanon", "23"))
+    print(print_my_name("youssef", "morocco", "31"))
+    print(print_my_name("amina", "tunisia", "25"))
+    print(print_my_name("khalid", "algeria", "32"))
+    print(print_my_name("samir", "libya", "28"))
+    print(print_my_name("mariam", "sudan", "27"))
+    print(print_my_name("ahmed", "egypt", "25"))
+
+    print(())
